@@ -1,0 +1,39 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "pytest",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/pytest -q",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "black: format",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/black fcdam tests examples",
+      "problemMatcher": []
+    },
+    {
+      "label": "ruff: check",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/ruff check fcdam tests examples",
+      "problemMatcher": []
+    },
+    {
+      "label": "run: basic_usage",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python examples/basic_usage.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "run: replicate_paper",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python examples/replicate_paper.py",
+      "problemMatcher": []
+    }
+  ]
+}

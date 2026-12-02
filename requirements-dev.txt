@@ -1,0 +1,29 @@
+# FCDAM development environment
+# Install with:  pip install -r requirements-dev.txt
+# Then install the package itself in editable mode (see README):
+#   pip install -e . --no-deps
+
+# --- Runtime (included) ----------------------------------------------------
+-r requirements.txt
+
+# --- Testing ---------------------------------------------------------------
+pytest>=7.4,<9.0
+pytest-cov>=4.1,<7.0
+
+# --- Formatting & linting --------------------------------------------------
+black>=23.12,<26.0
+ruff>=0.3,<1.0
+
+# --- Interactive / notebooks (for exploratory work on the paper) -----------
+jupyter>=1.0,<2.0
+ipykernel>=6.29,<8.0
+ipywidgets>=8.1,<9.0
+notebook>=7.0,<8.0
+
+# --- Nice-to-have during development (optional, safe to drop) -------------
+# Type-checking support used by Pylance in basic mode
+mypy>=1.8,<2.0
+types-setuptools>=68
+
+# Cross-platform file watching used by some test workflows
+watchdog>=3.0,<7.0

@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use FCDAM in academic work, please cite both the software and the accompanying paper."
+title: "FCDAM: Flourishing-Constrained Dynamic Accounting Model"
+abstract: >
+  A Python reference implementation of the Flourishing-Constrained Dynamic
+  Accounting Model, a computational framework for national economic
+  accounting that treats GDP as an instrument rather than an objective and
+  evaluates economic health as the sustainable capacity to keep flourishing
+  within feasible ecological and distributional bounds.
+type: software
+authors:
+  - family-names: "WANG"
+    given-names: "Hongxue, Harris"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "Athabasca University, Canada"
+  # Add one entry per author, in paper-author order.
+repository-code: "https://github.com/hongxueharriswang/fcdam-lib"
+url: "https://github.com/hongxueharriswang/fcdam-lib"
+license: MIT
+version: "0.1.0"
+date-released: "2027-01-01"
+keywords:
+  - flourishing
+  - economic health
+  - national accounting
+  - GDP
+  - sustainability
+  - economic measurement
+  - welfare economics
+identifiers:
+  - type: doi
+    value: "‹10.5281/zenodo.XXXXXXX›"
+    description: "Zenodo archive of this release (fill in on first release)"
+references:
+  - type: article
+    title: "The Flourishing-Constrained Dynamic Accounting Model"
+    authors:
+      - family-names: "‹Author›"
+        given-names: "‹First›"
+    # Add the paper's DOI, journal, year once published.

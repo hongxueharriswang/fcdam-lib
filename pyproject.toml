@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fcdam"
+version = "0.1.0"
+description = "Flourishing-Constrained Dynamic Accounting Model"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "FCDAM Contributors" }]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "pytest-cov", "black", "ruff", "jupyter"]
+opt = ["cvxpy>=1.4"]
+
+[tool.setuptools.packages.find]
+include = ["fcdam*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

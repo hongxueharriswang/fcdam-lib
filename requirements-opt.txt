@@ -1,0 +1,4 @@
+# FCDAM optional optimization extras
+# Install with:  pip install -r requirements-opt.txt
+-r requirements.txt
+cvxpy>=1.4,<2.0
